@@ -1,10 +1,28 @@
-function parseDdMm(value, year) {
-  const match = value.match(/^(\d{1,2})\/(\d{1,2})$/);
+function parseServiceWindowDate(value, year) {
+  const match = value.match(
+    /^(\d{1,2})\/(\d{1,2})(?:\s*[–—-]\s*(\d{1,2})\/(\d{1,2}))?$/
+  );
   if (!match) return null;
-  const day = Number(match[1]);
-  const month = Number(match[2]);
-  if (!Number.isInteger(day) || !Number.isInteger(month)) return null;
-  return new Date(year, month - 1, day);
+
+  const startDay = Number(match[1]);
+  const startMonth = Number(match[2]);
+  if (!Number.isInteger(startDay) || !Number.isInteger(startMonth)) return null;
+
+  const start = new Date(year, startMonth - 1, startDay);
+  if (Number.isNaN(start.getTime())) return null;
+
+  if (!match[3] || !match[4]) return { start, end: start };
+
+  const endDay = Number(match[3]);
+  const endMonth = Number(match[4]);
+  let endYear = year;
+  if (endMonth < startMonth || (endMonth === startMonth && endDay < startDay)) {
+    endYear = year + 1;
+  }
+
+  const end = new Date(endYear, endMonth - 1, endDay);
+  if (Number.isNaN(end.getTime())) return null;
+  return { start, end };
 }
 
 function styleServiceWindowTable(table) {
@@ -38,23 +56,23 @@ function styleServiceWindowTable(table) {
 
     if (!year || raw === "-") return;
 
-    const date = parseDdMm(raw, year);
-    if (!date || Number.isNaN(date.getTime())) return;
+    const parsed = parseServiceWindowDate(raw, year);
+    if (!parsed) return;
 
-    candidates.push({ cell, raw, date });
+    candidates.push({ cell, raw, start: parsed.start, end: parsed.end });
   });
 
   if (candidates.length === 0) return;
 
   let nextUpcoming = null;
   candidates.forEach((entry) => {
-    if (entry.date >= today && (!nextUpcoming || entry.date < nextUpcoming.date)) {
+    if (entry.end >= today && (!nextUpcoming || entry.start < nextUpcoming.start)) {
       nextUpcoming = entry;
     }
   });
 
   candidates.forEach((entry) => {
-    if (entry.date < today) {
+    if (entry.end < today) {
       entry.cell.innerHTML = `<s>${entry.raw}</s>`;
     } else if (nextUpcoming && entry.cell === nextUpcoming.cell) {
       entry.cell.innerHTML = `<span class="service-window-next-date">${entry.raw}</span>`;

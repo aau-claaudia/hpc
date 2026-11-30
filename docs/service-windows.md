@@ -1,9 +1,11 @@
 <!-- !!! warning "Next Service window: 13th and 15th of May 2025" -->
 
 Four times a year, all of our platforms are subject to *service windows* where changes and security upgrades are implemented.
-During these, we reserve an entire day for maintainance of the systems.
+During these, we reserve the scheduled period for maintainance of the systems.
 
-It should be expected that the platforms are offline for the entire day from 00:01 until 23:59 - but they may come online by the end of the days, as the work is finished.
+From the service window on **1 December 2026**, all service windows on **AI Cloud** and **Strato** last **two days**. The schedule below lists the full period for those windows.
+
+It should be expected that the platforms are offline from 00:01 on the first day of the service window until 23:59 on the last day. They may come online by the end of the window, as the work is finished.
 
 ## Schedule
 
@@ -14,10 +16,10 @@ A service window will take place on the following dates:
 
 | 2025  | 2026  | 2027 | 2028  |
 | ---   | ---   | ---  | ---   |
-| 11/02 | 10/02 | 09/02 | 08/02 |
-| 13/05 | 28/04 | 11/05 | 09/05 |
-| 16/09 | 15/09 | 14/09 | 12/09 |
-| 02/12 | 01/12 | 30/11 | 28/11 |
+| 11/02 | 10/02 | 09/02–10/02 | 08/02–09/02 |
+| 13/05 | 28/04 | 11/05–12/05 | 09/05–10/05 |
+| 16/09 | 15/09 | 14/09–15/09 | 12/09–13/09 |
+| 02/12 | 01/12–02/12 | 30/11–01/12 | 28/11–29/11 |
 
 **AI-LAB**
 
@@ -50,6 +52,8 @@ A service window will take place on the following dates:
 ## Strato virtual machines
 
 **Be sure to save your work** no later than the end of the day before the service window begins, as all virtual machines will be automatically shut down during the service window and any unsaved data will be lost.
+
+From 1 December 2026 the Strato service window lasts two days. Virtual machines stay shut down for the full period.
 
 Usage Management Process 
 
@@ -102,7 +106,7 @@ web-interface: [strato-new.claaudia.aau.dk](https://strato-new.claaudia.aau.dk/)
 
 
 ## AI Cloud
-In the days leading up to the service window, a reservation will be put in place for the entire cluster. The entirety of the cluster will therefore be unavailable for that day, but may come back online by the end of the day.
+In the days leading up to the service window, a reservation will be put in place for the entire cluster. From 1 December 2026 the cluster is unavailable for both days of the service window, and may come back online by the end of the second day.
 
 ### Submitting jobs leading up to the service window
 

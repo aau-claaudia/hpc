@@ -86,13 +86,13 @@ HPC RESOURCES may not, under any circumstances, be used for any purpose outside 
 !!! info "What is a service window?"
     A service window is a scheduled time when maintenance work is done on AAU's HPC systems that disrupt normal use. This maintenance can make the system temporarily unavailable or some resources unusable. AAU informs users in advance so they can plan their work around it. Once it's done, the system returns to normal and users can resume their work.
 
-    * **Scheduled service windows:** Four entire days each year are reserved for security updates. 
+    * **Scheduled service windows:** Four times a year, time is reserved for security updates. From 1 December 2026, each scheduled service window on Strato and AI Cloud lasts two days. 
     * **Planned service windows:** Occur when sub-system maintenance is required between the existing scheduled service windows.
     * **Emergency service windows:** All systems may be subject to emergency service windows. In the case of an accute emergency, all users will be informed of the nature and expected duration of the window.
 
 #### 7.1. Scheduled service windows for Strato and AI Cloud
 
-Four entire days each year are reserved for security updates. This may require that all hosts are restarted. Users should expect that all virtual machines will be shut off during this service window and the job queue will be cleared.
+Four times a year, time is reserved for security updates. From 1 December 2026, each of these service windows lasts two days. This may require that all hosts are restarted. Users should expect that all virtual machines will be shut off during this service window and the job queue will be cleared.
 
 Check the [Service Windows page](https://hpc.aau.dk/service-windows/) for more information about what to expect from each service window period.
 
