@@ -8,7 +8,8 @@
     src="//gc.zgo.at/count.js"></script>
 {% endblock %}
 
-{# Announce bar - Mistral outage + Strato / AI Cloud service window #}
+{# Announce bar - Mistral AI Studio / API keys #}
+{#
 {% block announce %}
 <div class="announce-bar announce-bar--danger" role="alert" aria-live="assertive">
   <p class="announce-bar__title">⚠ Mistral AI Studio: Currently unavailable</p>
@@ -21,7 +22,11 @@
     </a>
   </div>
 </div>
-<hr class="announce-bar__divider">
+{% endblock %}
+#}
+
+{# Announce bar - Strato / AI Cloud service window #}
+{% block announce %}
 <div class="announce-bar announce-bar--danger" role="status" aria-live="polite">
   <p class="announce-bar__title">⚠ Strato and AI Cloud: Scheduled service window</p>
   <p class="announce-bar__text">
