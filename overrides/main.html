@@ -8,6 +8,21 @@
     src="//gc.zgo.at/count.js"></script>
 {% endblock %}
 
+{# Announce bar - Mistral AI Studio / API keys #}
+{% block announce %}
+<div class="announce-bar announce-bar--danger" role="alert" aria-live="assertive">
+  <p class="announce-bar__title">⚠ Mistral AI Studio: Currently unavailable</p>
+  <p class="announce-bar__text">
+    Mistral AI Studio, including Mistral API keys, is not working at the moment. We are investigating the issue.
+  </p>
+  <div class="announce-bar__links">
+    <a class="announce-bar__link" style="background-color: #fff; color: #212121; border: 1px solid #ddd;" href="https://serviceportal.aau.dk/serviceportal?id=emp_taxonomy_topic&amp;topic_id=82a253e8838fc21053711d447daad328" aria-label="Open Serviceportal">
+      Serviceportal
+    </a>
+  </div>
+</div>
+{% endblock %}
+
 {# Announce bar - Power outage in Aalborg #}
 {#
 {% block announce %}
