@@ -8,7 +8,7 @@
     src="//gc.zgo.at/count.js"></script>
 {% endblock %}
 
-{# Announce bar - Mistral AI Studio / API keys #}
+{# Announce bar - Mistral outage + Strato / AI Cloud service window #}
 {% block announce %}
 <div class="announce-bar announce-bar--danger" role="alert" aria-live="assertive">
   <p class="announce-bar__title">⚠ Mistral AI Studio: Currently unavailable</p>
@@ -18,6 +18,18 @@
   <div class="announce-bar__links">
     <a class="announce-bar__link" style="background-color: #fff; color: #212121; border: 1px solid #ddd;" href="https://serviceportal.aau.dk/serviceportal?id=emp_taxonomy_topic&amp;topic_id=82a253e8838fc21053711d447daad328" aria-label="Open Serviceportal">
       Serviceportal
+    </a>
+  </div>
+</div>
+<hr class="announce-bar__divider">
+<div class="announce-bar announce-bar--danger" role="status" aria-live="polite">
+  <p class="announce-bar__title">⚠ Strato and AI Cloud: Scheduled service window</p>
+  <p class="announce-bar__text">
+    Strato and AI Cloud are undergoing scheduled maintenance on 1–2 December 2026. Both platforms are expected to be unavailable from 00:01 on 1 December until 23:59 on 2 December. Services may be restored before the end of the window.
+  </p>
+  <div class="announce-bar__links">
+    <a class="announce-bar__link" style="background-color: #fff; color: #212121; border: 1px solid #ddd;" href="/service-windows/" aria-label="Open service windows page">
+      Service windows
     </a>
   </div>
 </div>
