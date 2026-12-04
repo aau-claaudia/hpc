@@ -15,7 +15,7 @@ In exceptional cases, if we are unable to reach you, or if your jobs significant
 ## Ressource consumption
 The overall demand for GPU ressources fluctuates throughout the year, and we understand that demand is also dependent on the schedule of the individual student. We therefore prefer not to set a fixed limit on how many ressources an individual student can consume, as there may be times where they have a legitimate reason for high consumption. Instead we ask our users to be mindful of the overall supply, by making frequent asssesments of the queue.
 
-### GPU and job limits
+## GPU and job limits
 
 To ensure fair and efficient use of resources for all users, we have introduced the following global limits:
 
@@ -39,13 +39,17 @@ Responsible ressource consumption also involves taking care with multi-GPU alloc
 
 If possible, we recomend making good use of times with low consumption - ie. times outside of office hours; on weekends, during holidays, during the night, etc. The parameter `--begin` can be added to your Slurm command for this purpose.
 
-## Not allowed
+## CPU intensive jobs
 AI-LAB is designed for processing GPU-demanding batch jobs, that can be executed without the need for user interaction.
 
-### Interactive development sessions
-By *interactive development* we mean opening jobs, where you have a GPU available to you, but you only ocassinally run commands on the GPU. This results in a very ineffective utilisation of the GPU's, and decreases overall availability. Examples of interactive development session, could be connecting a Jupyter Notebook, Spyder, VS Code to a compute node.
-
-Interactive development is allowed on [UCloud](/ucloud/).
-
-### CPU demanding operations
 If your application can not make use of the GPU's - or does not require one, AI-LAB is not the correct platform. Instead we recomend making use of one of our other computing platforms. Have a look around this website, or [contact CLAAUDIA for guidance](https://aau.service-now.com/serviceportal?id=sc_cat_item&sys_id=34e8536083cfc21053711d447daad30a) on more suitable alternatives.
+
+### Development sessions on the front-end node using VS Code
+
+Increasingly we find that users are logging in to the platform with the [Remote SSH-extension](https://code.visualstudio.com/docs/remote/ssh) for VS Code (and forks thereof; Cursor, Antigravity, etc.). This puts immense pressure on the front end node, which results in the node becoming sluggish and unresponsive for all users on the system.  This is certainly a great feature, and one that we do plan on supporting in the future - but as of now, our support for it is very limited. We therefore ask our user's to take great care when using this feature:
+
+* Do keep an eye on your resource consumption: `htop -u $USER`.
+
+* Do not initiate file transfers via VS Code. File transfer processes should be as simple as possible. Follow our guidelines on [File handling]('http://localhost:8000/ai-lab/guides/file-handling/') instead.
+
+* Do take great care run AI coding asistants (vibe-coding sessions) on the front-end node. These have been found to create a substantial destabilizing load on the platform. If you need to use AI agents in your development workflows, you should develop locally on your own machine.
