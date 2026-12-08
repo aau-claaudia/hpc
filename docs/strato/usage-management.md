@@ -2,8 +2,9 @@
 icon: lucide/server-cog
 ---
 
-Effective from 16th September 2025
-> **Note:** Usage management as described on this page is only applicable to the **AAU Availability Zone**. 
+*Effective from 16th September 2025*
+
+!!! note "Usage management as described on this page is only applicable to the **AAU Availability Zone**"
 
 
 <div style="display: flex; gap: 2rem; align-items: flex-start; justify-content: center; flex-wrap: wrap;">
