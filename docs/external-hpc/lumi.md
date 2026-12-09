@@ -5,26 +5,72 @@ icon: lucide/paw-print
 
 # LUMI
 
-LUMI is a supercomputer located in Kajaani, Finland and ranks as the 11th most powerful supercomputer in the world according to the [Top 500 list](https://top500.org). 
+LUMI is a supercomputer located in Kajaani, Finland, and ranks as the 11th most powerful supercomputer in the world according to the [Top 500 list](https://top500.org) (as of December 2026).
 
-### Overview of resource pools
+The system was inaugrated in 2022, as a joint venture between [EuroHPC](https://www.lumi-supercomputer.eu/eurohpcju/) and the [LUMI consortium](https://www.lumi-supercomputer.eu/lumi-consortium/). Denmark is a member of both and therefore AAU researchers are eligible for resources from both.
 
-The system is funded jointly by [EuroHPC](https://www.lumi-supercomputer.eu/eurohpcju/) and the [LUMI consortium](https://www.lumi-supercomputer.eu/lumi-consortium/). The system's resources are thus distributed by a centralized european organization (EuroHPC), and nationally by the individual LUMI consortium member countries. Denmark is a member of both, and AAU's researchers can apply for compute-time from both.
+!!! warning "LUMI in 2027"
+
+    2027 is a transitional year for LUMI. The current hosting agreement between EuroHPC and the LUMI consortium ends on the 28th of October 2027, but the platform (in it's current form) will continue to be operated by the LUMI consortium beyond this date.
+
+    AAU researchers can therefore continue to obtain resources to the system via [DeiC's national resource pools](/external-hpc/deic-resources/#aaus-local-resource-pool) and [AAU's local resource pool](/external-hpc/deic-resources/#deics-national-resource-pool).
+
+    **2027-01-01 → 2027-04-28**
+
+    * Projects can be created as usual.
+    * Users can request resources by using our [LUMI access request form](https://aau.service-now.com/serviceportal?id=sc_cat_item&sys_id=d8a58078c358cb50f0f3041ad001318b).
+    * Maximum end date of these projects is 28th of October.
+    * We aim to allocate 100 % of the resources available to us in this period.
+
+    **2027-04-29 → 2027-10-28**
+
+    * <u>No new projects</u> can be created during this period.
+    * Existing projects will be allowed to continue until their end date.
+
+    **2027-10-29 and onwards**
+
+    * Project creation continues.
+    * We will receive a new pool of resources, and we will continue creating projects for the LUMI supercomputer.
 
 
 ## Apply for resources
 
-* Find an overview of the [EuroHPC resource pools](/external-hpc/eurohpc-resources/).
+??? example "EuroHPC"
 
-* Find an overview [DeiC's national resource calls](/external-hpc/deic-resources/).
+    Find our overview of [EuroHPC resource pools](/external-hpc/eurohpc-resources/).
 
-* Find the application form for [AAU's local resources](https://aau.service-now.com/serviceportal?id=sc_cat_item&sys_id=d8a58078c358cb50f0f3041ad001318b).
+    #### How much can I apply for?
 
-!!! example "Always test out the system first"
+    To get an idea of what is realistic to apply for, visit the page [Supercomputers Access Calls](https://www.eurohpc-ju.europa.eu/supercomputers/supercomputers-access-calls_en). Each call has a suggested range, which can be useful for determining which call is appropriate.
 
-    We want our local resources to be put to good use, and we therefore want to ask our users to help us ensure that allocated resources do not go to waste.
 
-    We therefore encourage our users to always start by reaching out for a modest amount of resources. This especially applies to new research projects, users who have not tried working with this particular systems, or have not tried out their particular software stack on this particular system.    
+??? example "DeiC's national resource calls"
+
+    Find our overview [DeiC's national resource calls](/external-hpc/deic-resources/).
+
+    #### How much can I apply for?
+
+    DeiC does not provide a range or a suggested number. Previous experience suggests that both projects with modest and very large resource needs can be awarded resources. We have seen projects with resource demands in the thousands to the hundreds of thousands (for both GPU/hours and CPU-core/hours).
+
+    To get an idea of the total amount available in each call, we can visit the page ["Grants"](https://www.deic.dk/en/grants) on DeiC's website, and find the "Call description" for the call in question.
+
+
+??? example "AAU's local resources"
+
+
+    In the beginning of each year, AAU is granted a pool of resources to be allocated to researchers throughout the year. This provides quick access to the system.
+
+    * Find the application form for [AAU's local resources](https://aau.service-now.com/serviceportal?id=sc_cat_item&sys_id=d8a58078c358cb50f0f3041ad001318b).
+
+    #### How much can I apply for?
+
+    We aim to award 100 % of the resources at a steady pace throughout the year, ie. 1/12th of the total annual each month.
+
+    * **GPU**: 60.000 annually **→** 5.000 monthly
+    * **CPU**: 1.300.000 annually **→** 110.00 monthly
+    * **Storage:** ~550.000 annually **→** 45.000 monthly
+
+    The demand for resources fluctuates, which means that sometimes our budget is more constrained, while at other times it's more flexibile. The numbers above are thus only indicative.
 
 
 !!! warning "LUMI's resource cutter"
@@ -38,7 +84,6 @@ The system is funded jointly by [EuroHPC](https://www.lumi-supercomputer.eu/euro
     * If the project's lifespan is 6 months or shorter, nothing is cut.
 
     Reference: ["LUMI - Resource cut-off policy"](https://lumi-supercomputer.eu/wp-content/uploads/2026/03/LUMI-Resource_cut-off_policy_2026.pdf)
-
 
 
 ## Hardware

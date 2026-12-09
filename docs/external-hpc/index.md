@@ -26,24 +26,17 @@ In addition to the HPC platforms that we provide locally at AAU, users can gain 
 ### DeiC HPC ressources 
 
 * :flag_dk: National resource pool
-* :material-file-document: Available via applications to DeiC calls (abbr. Danish e-infrastructure Consortium).
-* Learn more :octicons-arrow-right-16: [DeiC HPC resources](/external-hpc/deic-resources/).
+* :material-file-document: Available via applications to DeiC calls
+* Learn more :octicons-arrow-right-16: [DeiC HPC resources](/external-hpc/deic-resources/)
 
-!!! abstract "Open calls for DeiC's National HPC ressources"
-
-    There are currently no open calls. The next one is expected to be announced in July 2026.
 
 <hr>
 
 ### EuroHPC resources
 
 * :flag_eu: European resource pool 
-* :material-file-document: Available via applications to EuroHPC calls.
+* :material-file-document: Available via applications to EuroHPC calls
 * Learn more :octicons-arrow-right-16: [EuroHPC resources](/external-hpc/eurohpc-resources/)
-
-!!! abstract "Open calls for EuroHPC ressources"
-
-    Calls open and close on a continuous basis - learn more on our [EuroHPC section](/external-hpc/eurohpc-resources/#applicatons-to-eurohpc)
 
 
 <hr>

@@ -4,7 +4,7 @@ icon: lucide/cpu
 
 # DeiC resources
 
- [DeiC](https://www.deic.dk/en/node/330) is the overarching national body responsible for coordinating national HPC efforts on across all the danish universities. Among other things, they are responsible for distributing compute time on national HPC facilities.
+ [DeiC](https://www.deic.dk/en/node/330) is the national body responsible for coordinating national HPC efforts across all the danish universities. They are responsible for distributing compute time on national HPC facilities.
 
  - DeiC grants a portion of it's resources to the danish universities, for the purpose of providing direct access for their researchers. These are the **local resources** to the national HPC facilities.
 
@@ -20,35 +20,9 @@ icon: lucide/cpu
 
 <hr>
 
-## Applications to the national resource pool
+## AAU's local resource pool
 
-**Objective:** To allow researchers to apply for medium-large sized resource grants
-
-**Opens**: January/July
-
-**Deadline**: March / September
-
-**Grant decision**: June / December
-
-**Proces:**
-
-In the beginning of the year a new call is made available and researchers have a 3-month window in which they can apply. When the window ends there is a period, where a scientific committee evaluates the applications that have been submitted based on [predefined criteria](https://www.deic.dk/sites/default/files/2025-09/Proces%20for%20national%20call%20for%20e-resources.pdf#page=10). After this proces has been completed, applicants receive a response on the decision - 6 months after the call opened. This cycle repeats twice a year.
-
-**How to apply:**
-
-The national application calls are always announced on [DeiC's website](https://www.deic.dk/en/supercomputing-hpc/get-started/apply-computing-power) - look for the *call text* (pdf), to learn about available resources, the proces, etc. Applications are submitted through the [e-grant service](https://www.e-grant.dk/) (structured as an application form with a series of questions). It's possible to get an overview of these questions by logging in to the platform, or viewing see DeiC's [guide on using the service](https://www.deic.dk/sites/default/files/2025-09/E-resource%20Application%20Guide%20v%201.3.pdf)). Further it can also be useful to read the section ["Assessment criteria"](https://www.deic.dk/sites/default/files/2025-09/Proces%20for%20national%20call%20for%20e-resources.pdf#page=10) of the official process description.
-
-!!! questions "Questions regarding national HPC grants"
-
-    If you have questions about <u>an application</u> to a national grant - reach out to CLAAUDIA via [serviceportal.aau.dk](https://aau.service-now.com/serviceportal?id=sc_cat_item&sys_id=34e8536083cfc21053711d447daad30a).
-
-    If you have questions regarding <u>an existing</u> national grant - reach out to DeiC's HPC back office through their [service desk](https://deic-backoffice.atlassian.net/servicedesk/customer/portal/1).
-
-<hr>
-
-## Applications to the local resource pool
-
-**Objective:** Testing purposes - but grants are also handed out in modest amounts for regular project work
+**Objective:** Testing purposes and regular project work in modest amounts.
 
 **Deadline:** None (continuous handouts)
 
@@ -69,6 +43,32 @@ In the beginning of every year CLAAUDIA receives an amount of resources to hand 
     Reach out to CLAAUDIA via [serviceportal.aau.dk](https://aau.service-now.com/serviceportal?id=sc_cat_item&sys_id=34e8536083cfc21053711d447daad30a).
 
 <hr>
+
+
+## DeiC's national resource pool
+
+**Objective:** To allow researchers to apply for medium-large sized resource grants
+
+**Opens**: January/July
+
+**Deadline**: March / September
+
+**Grant decision**: June / December
+
+**Description:** In the beginning of the year a new call is made available and researchers have a 3-month window in which they can apply. When the window ends there is a period, where a scientific committee evaluates the applications that have been submitted based on [predefined criteria](https://www.deic.dk/sites/default/files/2025-09/Proces%20for%20national%20call%20for%20e-resources.pdf#page=10). After this proces has been completed, applicants receive a response on the decision - 6 months after the call opened. This cycle repeats twice a year.
+
+**How to apply:**
+
+The national application calls are always announced on [DeiC's website](https://www.deic.dk/en/grants) - look for the *call text* (pdf), to learn about available resources, the proces, etc. Applications are submitted through the [e-grant service](https://www.e-grant.dk/) (structured as an application form with a series of questions). It's possible to get an overview of these questions by logging in to the platform, or viewing see DeiC's [guide on using the service](https://www.deic.dk/sites/default/files/2025-09/E-resource%20Application%20Guide%20v%201.3.pdf)). Further it can also be useful to read the section ["Assessment criteria"](https://www.deic.dk/sites/default/files/2025-09/Proces%20for%20national%20call%20for%20e-resources.pdf#page=10) of the official process description.
+
+!!! questions "Questions regarding national HPC grants"
+
+    If you have questions about <u>an application</u> to a national grant - reach out to CLAAUDIA via [serviceportal.aau.dk](https://aau.service-now.com/serviceportal?id=sc_cat_item&sys_id=34e8536083cfc21053711d447daad30a).
+
+    If you have questions regarding <u>an existing</u> national grant - reach out to DeiC's HPC back office through their [service desk](https://deic-backoffice.atlassian.net/servicedesk/customer/portal/1).
+
+<hr>
+
 
 
 
