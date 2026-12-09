@@ -30,7 +30,10 @@ The system was inaugrated in 2022, as a joint venture between [EuroHPC](https://
     **2027-10-29 and onwards**
 
     * Project creation continues.
-    * We will receive a new pool of resources, and we will continue creating projects for the LUMI supercomputer.
+    * We will receive a new pool of resources, and we will continue creating projects for the LUMI supercomputer in it's current form.
+    * **The next generation:**
+        A successor to the current LUMI Supercomputer is currently being built, and will include newer generation hardware (AMD Instinct MI430X GPU’s and 6th Generation AMD EPYC CPU’s. LUMI-AI (as it will be called) is expected to come online in the second half of 2027. Find the [DeiC article](https://www.deic.dk/en/node/831) about this to learn more.
+
 
 
 ## Apply for resources
