@@ -13,28 +13,27 @@ The system was inaugrated in 2022, as a joint venture between [EuroHPC](https://
 
     2027 is a transitional year for LUMI. The current hosting agreement between EuroHPC and the LUMI consortium ends on the 28th of October 2027, but the platform (in it's current form) will continue to be operated by the LUMI consortium beyond this date.
 
-    AAU researchers can therefore continue to obtain resources to the system via [DeiC's national resource pools](/external-hpc/deic-resources/#aaus-local-resource-pool) and [AAU's local resource pool](/external-hpc/deic-resources/#deics-national-resource-pool).
 
     **2027-01-01 → 2027-04-28**
 
-    * Projects can be created as usual.
-    * Users can request resources by using our [LUMI access request form](https://aau.service-now.com/serviceportal?id=sc_cat_item&sys_id=d8a58078c358cb50f0f3041ad001318b).
-    * Maximum end date of these projects is 28th of October.
-    * We aim to allocate 100 % of the resources available to us in this period.
+    * Projects can be created as usual. Users can obtain resources via:
+        * [DeiC's national resource pools](/external-hpc/deic-resources/#aaus-local-resource-pool)
+        * [AAU's local resource pool](/external-hpc/deic-resources/#deics-national-resource-pool).
+        * [EuroHPC resource pools](/external-hpc/eurohpc-resources/).
+    * Maximum end date of projects is 28th of October.
 
     **2027-04-29 → 2027-10-28**
 
     * <u>No new projects</u> can be created during this period.
-    * Existing projects will be allowed to continue until their end date.
+    * Existing projects can continue until their end date.
 
     **2027-10-29 and onwards**
 
-    * Project creation continues.
+    * Project creation continues. Users can obtain resources via:
+        * [DeiC's national resource pools](/external-hpc/deic-resources/#aaus-local-resource-pool)
+        * [AAU's local resource pool](/external-hpc/deic-resources/#deics-national-resource-pool).
     * We will receive a new pool of resources, and we will continue creating projects for the LUMI supercomputer in it's current form.
-    * **The next generation:**
-        A successor to the current LUMI Supercomputer is currently being built, and will include newer generation hardware (AMD Instinct MI430X GPU’s and 6th Generation AMD EPYC CPU’s. LUMI-AI (as it will be called) is expected to come online in the second half of 2027. Find the [DeiC article](https://www.deic.dk/en/node/831) about this to learn more.
-
-
+    * A successor to the current LUMI Supercomputer becomes available with a newer generation hardware (AMD Instinct MI430X GPU’s and 6th Generation AMD EPYC CPU’s).
 
 ## Apply for resources
 
