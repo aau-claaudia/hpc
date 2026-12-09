@@ -17,8 +17,8 @@ The system was inaugrated in 2022, as a joint venture between [EuroHPC](https://
     **2027-01-01 → 2027-04-28**
 
     * Projects can be created as usual. Users can obtain resources via:
-        * [DeiC's national resource pools](/external-hpc/deic-resources/#aaus-local-resource-pool)
-        * [AAU's local resource pool](/external-hpc/deic-resources/#deics-national-resource-pool).
+        * [AAU's local resource pool](/external-hpc/deic-resources/#aaus-local-resource-pool)
+        * [DeiC's national resource pools](/external-hpc/deic-resources/#deics-national-resource-pool).
         * [EuroHPC resource pools](/external-hpc/eurohpc-resources/).
     * Maximum end date of projects is 28th of October.
 
