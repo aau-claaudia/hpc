@@ -33,7 +33,9 @@ Even though we did not specify anything, this job is run with the default parame
 
 ## Unprivileged access
 
-Users can launch an infinite number of jobs by using the flag `--qos=unprivileged`. This is an attempt to make the most of the hardware and potentially run 100 % of the time.
+!!! warning "Temporarily limited to 2 jobs"
+
+Users can launch an additional 2 jobs by using the flag `--qos=unprivileged`.
 
 ```
 srun --qos=unprivileged --time=2-00:00:00 hostname
