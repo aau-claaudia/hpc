@@ -9,22 +9,21 @@ LUMI is a supercomputer located in Kajaani, Finland, and ranks as the 11th most 
 
 The system was inaugrated in 2022, as a joint venture between [EuroHPC](https://www.lumi-supercomputer.eu/eurohpcju/) and the [LUMI consortium](https://www.lumi-supercomputer.eu/lumi-consortium/). Denmark is a member of both and therefore AAU researchers are eligible for resources from both.
 
+## Apply for resources
+
+
 !!! warning "LUMI in 2027"
 
-    2027 is a transitional year for LUMI. The current hosting agreement between EuroHPC and the LUMI consortium ends on the 28th of October 2027, but the platform (in it's current form) will continue to be operated by the LUMI consortium beyond this date.
+    2027 is a transitional year for LUMI. The current hosting agreement between EuroHPC and the LUMI consortium ends on the 28th of October 2027. 
 
+    DeiC has announced that the danish universities (including AAU) will not receive any local resources before this date.
 
-    **2027-01-01 → 2027-04-28**
+    The platform (in it's current form) will continue to be operated by the LUMI consortium beyond this date.
 
-    * Projects can be created as usual. Users can obtain resources via:
-        * [AAU's local resource pool](/external-hpc/deic-resources/#aaus-local-resource-pool)
-        * [DeiC's national resource pools](/external-hpc/deic-resources/#deics-national-resource-pool).
-        * [EuroHPC resource pools](/external-hpc/eurohpc-resources/).
-    * Maximum end date of projects is 28th of October.
+    **2027-01-01 → 2027-10-28**
 
-    **2027-04-29 → 2027-10-28**
+    * DeiC has announced that <u>no new projects</u> can be created during this period.
 
-    * <u>No new projects</u> can be created during this period.
     * Existing projects can continue until their end date.
 
     **2027-10-29 and onwards**
@@ -35,7 +34,6 @@ The system was inaugrated in 2022, as a joint venture between [EuroHPC](https://
     * We will receive a new pool of resources, and we will continue creating projects for the LUMI supercomputer in it's current form.
     * A successor to the current LUMI Supercomputer becomes available with a newer generation hardware (AMD Instinct MI430X GPU’s and 6th Generation AMD EPYC CPU’s).
 
-## Apply for resources
 
 ??? example "EuroHPC"
 
@@ -48,6 +46,8 @@ The system was inaugrated in 2022, as a joint venture between [EuroHPC](https://
 
 ??? example "DeiC's national resource calls"
 
+    !!! warning "Likely no resources before 2027-10-28"
+
     Find our overview [DeiC's national resource calls](/external-hpc/deic-resources/).
 
     #### How much can I apply for?
@@ -59,6 +59,7 @@ The system was inaugrated in 2022, as a joint venture between [EuroHPC](https://
 
 ??? example "AAU's local resources"
 
+    !!! warning "No resources before 2027-10-28"
 
     In the beginning of each year, AAU is granted a pool of resources to be allocated to researchers throughout the year. This provides quick access to the system.
 
@@ -75,7 +76,7 @@ The system was inaugrated in 2022, as a joint venture between [EuroHPC](https://
     The demand for resources fluctuates, which means that sometimes our budget is more constrained, while at other times it's more flexibile. The numbers above are thus only indicative.
 
 
-!!! warning "LUMI's resource cutter"
+??? warning "LUMI's resource cutter"
 
     In order to ensure consistency in the availability of resources, LUMI has imposed a *resource cutting* mechanism that affects projects that run for more than 6 months (ie. projects with a shorter lifespan are not affected). If 40 % of the allocated resources have not been consumed within 6 months, an amount up to 40 % is cut from the total allocation. To clarify:
 
