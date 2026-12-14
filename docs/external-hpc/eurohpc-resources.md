@@ -29,7 +29,7 @@ There are multiple calls throughout the year. Find them in the table below:
 
 !!! tip "Assistance with writing applications to EuroHPC" 
 
-    [The Danish National Competency Centre for HPC](https://www.deic.dk/da/supercomputing-hpc/national-competence-center/eurocc-2) provides support for researchers interested in submitting applications to EuroHPC. Their guidance includes selecting an HPC facility that fits your objectives together with an appropriate resource type. They give detailed advice before submitting applications to EuroHPC. 
+    [EuroCC](https://eurocc.dk/) (The Danish National Competency Centre for HPC) provides support for researchers interested in submitting applications to EuroHPC. Their guidance includes selecting an HPC facility that fits your objectives together with an appropriate resource type. They give detailed advice before submitting applications to EuroHPC. 
 
-    If you are interested in this oppurtunity - [reach out to them here](mailto:dennis.wollbrink@deic.dk) 
+    If you are interested in this oppurtunity - [reach out to them here](https://eurocc.dk/#contact) 
 
