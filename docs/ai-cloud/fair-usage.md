@@ -31,6 +31,8 @@ In addition to the default resource limitations that are in place on the platfor
 
 * Ensure that your jobs occupy resources only as long as they are needed.
 
+* Do not run jobs on that do not require a GPU on the GPU nodes. Run them on the CPU partition instead.
+
 * Do not allocate GPU's do your job, if it does not need them. Run on them on the CPU partition instead.
 
 * If you intend to allocate multiple GPU's to your job, it is your responsibility to ensure that your project is able to make use of the increased number of GPU-devices in a meaningful way.
