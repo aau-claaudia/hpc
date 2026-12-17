@@ -50,6 +50,6 @@ Increasingly we find that users are logging in to the platform with the [Remote 
 
 * Do keep an eye on your resource consumption: `htop -u $USER`.
 
-* Do not initiate file transfers via VS Code. File transfer processes should be as simple as possible. Follow our guidelines on [File handling]('http://localhost:8000/ai-lab/guides/file-handling/') instead.
+* Do not initiate file transfers via VS Code. File transfer processes should be as simple as possible. Follow our guidelines on [File handling](/ai-lab/guides/file-handling/) instead.
 
 * Do take great care run AI coding asistants (vibe-coding sessions) on the front-end node. These have been found to create a substantial destabilizing load on the platform. If you need to use AI agents in your development workflows, you should develop locally on your own machine.
