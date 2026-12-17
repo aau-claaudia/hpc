@@ -1,5 +1,14 @@
 <div class="grid cards three" markdown>
 
+-   ##### 17 December 2026
+
+    ---
+
+    #### :lucide-star: Webinar: Make audio transcription easier with Transcriber
+    20 January 2027, 12:30–13:30. Introduction to Transcriber on UCloud, including the new web interface and editing features. Online via Zoom. English.
+
+    [:lucide-arrow-right: Read more](https://www.researcher.aau.dk/webinar-make-audio-transcription-easier-with-transcriber-event181750)
+
 -   ##### 2 October 2026
 
     ---
