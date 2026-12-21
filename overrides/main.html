@@ -8,6 +8,21 @@
     src="//gc.zgo.at/count.js"></script>
 {% endblock %}
 
+{# Announce bar - UCloud compute node reboot #}
+{% block announce %}
+<div class="announce-bar announce-bar--danger" role="alert" aria-live="assertive">
+  <p class="announce-bar__title">⚠ UCloud: Reboot of all compute nodes</p>
+  <p class="announce-bar__text">
+    On Monday 21 December 2026 we are rebooting all compute nodes to install important updates. All jobs will be terminated. UCloud will remain available, but users might experience occasional errors until everything has been updated.
+  </p>
+  <div class="announce-bar__links">
+    <a class="announce-bar__link" style="background-color: #fff; color: #212121; border: 1px solid #ddd;" href="https://status.cloud.sdu.dk/" aria-label="Open UCloud status">
+      UCloud status
+    </a>
+  </div>
+</div>
+{% endblock %}
+
 {# Announce bar - Mistral AI Studio / API keys #}
 {#
 {% block announce %}
